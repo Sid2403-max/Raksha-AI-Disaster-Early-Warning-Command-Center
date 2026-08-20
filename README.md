@@ -6,7 +6,6 @@
 [![Gemini 1.5](https://img.shields.io/badge/Google_Gemini-1.5_Flash-8E75B2?style=flat&logo=google&logoColor=white)](https://ai.google.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5.4-646CFF?style=flat&logo=vite&logoColor=white)](https://vitejs.dev/)
 [![Leaflet](https://img.shields.io/badge/Leaflet-1.9-199900?style=flat&logo=leaflet&logoColor=white)](https://leafletjs.com/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 > **"Transforming raw district-level meteorological data into actionable, village-level advisories in regional Indian languages — powered by multimodal AI and crowdsourced computer vision."**
 
@@ -187,8 +186,3 @@ OOSC/
 - [ ] **Drone Imagery Integration**: Batch aerial image ingestion for post-cyclone infrastructure surveys.
 - [ ] **Audio Broadcasts**: Text-to-Speech (TTS) voice alerts in local dialects for non-literate residents.
 
----
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
