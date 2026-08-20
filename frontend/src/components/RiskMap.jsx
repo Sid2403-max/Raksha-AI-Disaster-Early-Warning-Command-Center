@@ -71,7 +71,7 @@ export default function RiskMap({ zones, selectedZone, onSelectZone }) {
     }).addTo(map)
 
     // Custom zoom controls
-    L.control.zoom({ position: 'bottomright' }).addTo(map)
+    L.control.zoom({ position: 'topright' }).addTo(map)
 
     mapInstanceRef.current = map
 
