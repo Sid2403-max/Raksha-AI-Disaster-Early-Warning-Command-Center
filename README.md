@@ -180,22 +180,6 @@ OOSC/
 
 ---
 
-## 🎯 2-Minute Demo / Pitch Flow
-
-1. **The Brief (0:00 - 0:30)**:
-   - Present the core thesis: *Indian disaster warnings are district-wide and bureaucratic. Raksha AI makes them village-level, vernacular, and actionable.*
-2. **Command Center Map (0:30 - 1:00)**:
-   - Show the dark command center map with live zones across Assam, Bihar, Odisha, and Maharashtra.
-   - Click on the **Brahmaputra Valley** zone. Toggle between **English**, **हिन्दी**, and **मराठी**. Show the river gauge at **101.5% danger level** and point out the checklist.
-3. **Live AI Computer Vision Report (1:00 - 1:45)**:
-   - Click **"Report Field Damage"** in the sidebar.
-   - Drop a flooded street photo and hit **"Assess with Gemini Vision"**.
-   - Show Gemini Vision extracting severity score (e.g. `7.8/10`), depth (`~65cm`), and auto-generating a crowdsourced alert pin on the map and feed via WebSockets.
-4. **Shelter Routing & Closing (1:45 - 2:00)**:
-   - Demonstrate nearest relief camp locator with capacity and emergency contacts.
-
----
-
 ## 🔮 Roadmap
 
 - [ ] **SMS / WhatsApp Fallback (Twilio / Gupshup)**: Automated fallback broadcasts for regions with intermittent 2G/no internet access.
